@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+inputs/
+outputs/
+*.csv
+*.xlsx
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+*.png
+*.pdf
+*.docx
+*.zip
+.env
