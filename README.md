@@ -1,8 +1,10 @@
-# Rainstorm mobility figures
+# Rainstorm mobility analysis and figures
 
-Plotting code accompanying *Mobility redistribution masks contraction during extreme rainfalls*.
+Analysis and figure code accompanying *Mobility redistribution masks contraction during extreme rainfalls*.
 
 The scripts plot Figs. 1–3 from completed analysis tables and generate and assemble the case graphics in Figs. 4–5. They do not fit the study models. The bootstrap dots in Fig. 1 reproduce the display with the original seeds and archived process data.
+
+The analysis and case scripts are documented in [ANALYSIS.md](ANALYSIS.md). They are separate from the figure commands below. Merely running the figure commands does not fit the study models.
 
 ## Setup
 
@@ -43,4 +45,4 @@ Supply the original 600 dpi, 4251-pixel-wide exports under the names china.png, 
 | London | london_replication_results.csv, tfl_2021.csv, weather.json |
 | New York | figure_brooklyn_streets.geojson, station_groups.csv, figure_hourly.csv, phase_estimates.csv |
 
-The repository contains code and documentation. Study tables, case exports, manuscript files, credentials and third-party basemaps are excluded.
+The repository contains code and documentation, including a generator for entirely synthetic example inputs. Study tables, case exports, manuscript files, credentials and third-party basemaps are excluded.

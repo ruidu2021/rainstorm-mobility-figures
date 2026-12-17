@@ -15,3 +15,11 @@ outputs/
 *.docx
 *.zip
 .env
+*.npz
+*.npy
+*.parquet
+*.sqlite*
+*.csv.gz
+*.json
+*.tsv
+source_data/
